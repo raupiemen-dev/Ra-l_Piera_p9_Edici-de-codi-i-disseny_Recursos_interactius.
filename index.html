@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="cat">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>❄️ Desembre 2026 ❄️</title>
+
+<style>
+*{
+    box-sizing:border-box;
+    margin:0;
+    padding:0;
+}
+
+body{
+    background:#f5faff;
+    font-family:Arial, sans-serif;
+}
+
+/* CONTENEDOR */
+.calendar{
+    width:100%;
+    padding:30px;
+}
+
+/* TITULO */
+.calendar h1{
+    text-align:left;
+    font-size:5rem;        
+    font-weight:900;     
+    text-transform:uppercase;
+    margin-bottom:15px;
+    letter-spacing:4px;
+    text-shadow:3px 3px 8px rgba(0,0,0,0.2);
+    position:relative;
+}
+
+/* LINEA DECORATIVA */
+.calendar h1::after{
+    content:"";
+    display:block;
+    width:120px;
+    height:6px;
+    background:#cfe2ff;
+    margin-top:12px;
+    border-radius:5px;
+}
+/* DIAS SEMANA */
+.weekdays{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    text-align:center;
+    font-weight:bold;
+    margin-bottom:15px;
+}
+
+.weekdays div{
+    padding:10px 0;
+}
+
+/* GRID */
+.days{
+    display:grid;
+    grid-template-columns:repeat(7,1fr);
+    gap:15px;
+}
+
+/* CUADROS */
+.day{
+    min-height:120px;
+    border:2px solid #cfe2ff;
+    border-radius:12px;
+    padding:10px;
+    background:#f0f8ff;
+}
+
+/* NUMERO */
+.day span{
+    font-weight:bold;
+    font-size:1.3rem;
+}
+
+/* FESTIVOS */
+.day em{
+    display:block;
+    font-size:0.75rem;
+    margin-top:6px;
+    font-style:normal;
+    font-weight:700;  
+}
+
+/* VACIOS */
+.empty{
+    background:transparent;
+    border:none;
+}
+</style>
+</head>
+
+<body>
+
+<div class="calendar">
+
+<h1>❄️ Desembre 2026 ❄️</h1>
+
+<div class="weekdays">
+    <div>dl</div>
+    <div>dm</div>
+    <div>dc</div>
+    <div>dj</div>
+    <div>dv</div>
+    <div>ds</div>
+    <div>dg</div>
+</div>
+
+<div class="days">
+
+<div class="day empty"></div>
+<div class="day empty"></div>
+
+<div class="day"><span>1</span></div>
+<div class="day"><span>2</span></div>
+<div class="day"><span>3</span></div>
+<div class="day"><span>4</span></div>
+<div class="day"><span>5</span></div>
+
+<div class="day">
+<span>6</span>
+<em>Raül</em>
+<em>Dia de la constitució</em>
+</div>
+
+<div class="day"><span>7</span></div>
+
+<div class="day">
+<span>8</span>
+<em>La concepció</em>
+</div>
+
+<div class="day"><span>9</span></div>
+<div class="day"><span>10</span></div>
+<div class="day"><span>11</span></div>
+<div class="day"><span>12</span></div>
+<div class="day"><span>13</span></div>
+
+<div class="day"><span>14</span></div>
+<div class="day"><span>15</span></div>
+<div class="day"><span>16</span></div>
+<div class="day"><span>17</span></div>
+<div class="day"><span>18</span></div>
+<div class="day"><span>19</span></div>
+<div class="day"><span>20</span></div>
+
+<div class="day"><span>21</span></div>
+<div class="day"><span>22</span></div>
+<div class="day"><span>23</span></div>
+<div class="day"><span>24</span></div>
+
+<div class="day">
+<span>25</span>
+<em>Nadal</em>
+</div>
+
+<div class="day"><span>26</span></div>
+<div class="day"><span>27</span></div>
+
+<div class="day"><span>28</span></div>
+<div class="day"><span>29</span></div>
+<div class="day"><span>30</span></div>
+
+<div class="day">
+<span>31</span>
+<em>Cap d'Any</em>
+</div>
+
+</div>
+</div>
+
+</body>
+</html>
